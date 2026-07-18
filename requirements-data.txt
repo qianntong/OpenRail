@@ -1,0 +1,6 @@
+# Focused dependencies for data/rail_database_builder.py.
+# GDAL/ogr2ogr and osmium-tool are system packages and are not installed here.
+geopandas>=1.0,<2
+pyproj>=3.6,<4
+rasterio>=1.3,<2
+shapely>=2.0,<3
